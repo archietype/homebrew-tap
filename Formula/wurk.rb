@@ -1,7 +1,7 @@
 # Source formula until the first tagged Wurk release.
 # GoReleaser overwrites this file with a bottled formula on each vX.Y.Z tag.
 class Wurk < Formula
-  desc "A tiny work journal for your terminal"
+  desc "Tiny work journal for your terminal"
   homepage "https://github.com/archietype/wurk"
   url "https://github.com/archietype/wurk/archive/refs/heads/main.tar.gz"
   version "0.0.0-dev"
